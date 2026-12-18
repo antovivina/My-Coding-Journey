@@ -457,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2469-convert-the-temperature](https://github.com/antovivina/My-Coding-Journey/tree/master/2469-convert-the-temperature) |
 | [2485-find-the-pivot-integer](https://github.com/antovivina/My-Coding-Journey/tree/master/2485-find-the-pivot-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/antovivina/My-Coding-Journey/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2582-pass-the-pillow](https://github.com/antovivina/My-Coding-Journey/tree/master/2582-pass-the-pillow) |
 | [2651-calculate-delayed-arrival-time](https://github.com/antovivina/My-Coding-Journey/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/antovivina/My-Coding-Journey/tree/master/2652-sum-multiples) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/antovivina/My-Coding-Journey/tree/master/2729-check-if-the-number-is-fascinating) |
@@ -549,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2154-keep-multiplying-found-values-by-two](https://github.com/antovivina/My-Coding-Journey/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/antovivina/My-Coding-Journey/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2553-separate-the-digits-in-an-array](https://github.com/antovivina/My-Coding-Journey/tree/master/2553-separate-the-digits-in-an-array) |
+| [2582-pass-the-pillow](https://github.com/antovivina/My-Coding-Journey/tree/master/2582-pass-the-pillow) |
 | [2810-faulty-keyboard](https://github.com/antovivina/My-Coding-Journey/tree/master/2810-faulty-keyboard) |
 | [2974-minimum-number-game](https://github.com/antovivina/My-Coding-Journey/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/antovivina/My-Coding-Journey/tree/master/3360-stone-removal-game) |
