@@ -447,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/antovivina/My-Coding-Journey/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/antovivina/My-Coding-Journey/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/antovivina/My-Coding-Journey/tree/master/0412-fizz-buzz) |
+| [0492-construct-the-rectangle](https://github.com/antovivina/My-Coding-Journey/tree/master/0492-construct-the-rectangle) |
 | [0523-continuous-subarray-sum](https://github.com/antovivina/My-Coding-Journey/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/antovivina/My-Coding-Journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [0976-largest-perimeter-triangle](https://github.com/antovivina/My-Coding-Journey/tree/master/0976-largest-perimeter-triangle) |
